@@ -16,7 +16,7 @@ let
       rm "$out/bin/helium"
       makeWrapper ${helium}/bin/helium "$out/bin/helium" \
         --prefix LD_LIBRARY_PATH : "${pkgs.gtk3}/lib" \
-        --add-flags "--disable-print-preview"
+        --add-flags "--disable-print-preview --disable-features=WaylandWpColorManagerV1"
     '';
   };
 in
