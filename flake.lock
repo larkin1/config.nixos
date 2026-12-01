@@ -40,10 +40,10 @@
     "config-quickshell": {
       "flake": false,
       "locked": {
-        "lastModified": 1795899005,
-        "narHash": "sha256-JEKd6EhJcbQ84BcHGM6Yxbp7XdlyR3zpQ4OG5PFJSO8=",
+        "lastModified": 1796129694,
+        "narHash": "sha256-fwQTJIsCyDLpMvmFrL5/ntQaQ9Jdbd0/ruUhqbezbNc=",
         "ref": "refs/heads/main",
-        "rev": "6a911e612668bccd93502002e82af2a6f1bd085b",
+        "rev": "9627fbab5e0ec854953171d82c7565e5a63b7355",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/larkin1/config.quickshell"
