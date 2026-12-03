@@ -8,7 +8,11 @@ _:
   ];
 
   programs = {
-    direnv.enable = true;
+    direnv = {
+      enable = true;
+      nix-direnv.enable = true;
+      settings.global.hide_env_diff = true;
+    };
     nix-index.enableZshIntegration = true;
     nix-index-database.comma.enable = true;
   };
