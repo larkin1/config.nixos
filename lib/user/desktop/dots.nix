@@ -9,7 +9,7 @@ _:
     ../../../configs/fuzzel.nix
     ../../../configs/gtk/gtk.nix
     ../../../configs/starship.nix
-    ../../../configs/spicetify.nix
+    # ../../../configs/spicetify.nix
     ../../../configs/hypr/hypr.nix
     ../../../configs/yazi/yazi.nix
     ../../../configs/quickshell.nix

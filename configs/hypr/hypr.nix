@@ -3,6 +3,7 @@
   config,
   hostname,
   username,
+  inputs,
   ...
 }:
 
@@ -10,6 +11,8 @@ let
   name = "hypr";
   input = "${config.custom.theming.templatesDir}/${name}";
   output = ".config/${name}/lua/theme.lua";
+
+  hyprscreenshot = inputs.hyprscreenshot.packages.${pkgs.stdenv.hostPlatform.system}.default;
 in
 {
   config = {
@@ -27,7 +30,7 @@ in
         hyprcursor
         rose-pine-hyprcursor
         grim
-        slurp
+        hyprscreenshot
         satty
         libnotify
         dunst

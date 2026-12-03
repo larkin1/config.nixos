@@ -41,6 +41,7 @@ in
         bash-language-server
         shellcheck
         shfmt
+        clang-tools
       ];
 
       files = {

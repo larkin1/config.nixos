@@ -4,16 +4,13 @@ local T = require("lua.theme")
 -- program shortcuts
 hl.bind(M.mainMod .. " + Q", hl.dsp.exec_cmd(M.terminal))
 hl.bind(M.mainMod .. " + E", hl.dsp.exec_cmd(M.fileManager))
--- hl.bind(M.mainMod .. " + R", hl.dsp.exec_cmd(M.runMenu))
+hl.bind(M.mainMod .. " + S", hl.dsp.exec_cmd("hyprscreenshot -o /tmp/Screenshots -n --ocr eng"))
 hl.bind(M.mainMod .. " + R", hl.dsp.exec_cmd('qs ipc call screens openMulti launcher'))
 hl.bind(M.mainMod .. " + SEMICOLON",
   hl.dsp.exec_cmd('BEMOJI_PICKER_CMD="$HOME/.config/hypr/scripts/fuzzel-emoji-picker.sh" bemoji'))
 hl.bind(M.mainMod .. " + GRAVE", hl.dsp.exec_cmd('qs ipc call screens toggleMulti'))
 
 -- clipboard
-local function rgb(c) return c:sub(5) end
-hl.bind(M.mainMod .. " + S", hl.dsp.exec_cmd(string.format(
-  "$HOME/.config/hypr/scripts/screenshot.sh %s %s", rgb(T.scrim), rgb(T.outline))))
 hl.bind(M.mainMod .. " + V", hl.dsp.exec_cmd("cliphist list | fuzzel --dmenu | cliphist decode | wl-copy"))
 
 -- window commands

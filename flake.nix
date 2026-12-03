@@ -31,6 +31,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    hyprscreenshot = {
+      url = "git+https://github.com/larkin1/hyprscreenshot?ref=keyboard_shortcuts&shallow=1";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # --- Configurations ---
     config-nvim = {
       # i keep my nvim config in a separate repo because i also want it elsewhere
