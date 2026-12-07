@@ -29,7 +29,7 @@ in
         hyprpaper
         hyprcursor
         rose-pine-hyprcursor
-        grim
+        slurp
         hyprscreenshot
         satty
         libnotify
