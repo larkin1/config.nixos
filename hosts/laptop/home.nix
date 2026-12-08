@@ -7,6 +7,7 @@
     ../../lib/user/desktop/dots.nix
     ../../lib/user/programs/defaults.nix
     ../../lib/user/programs/helium.nix
+    ../../lib/user/programs/vm.nix
   ];
 
   hjem.users."${username}" = {
