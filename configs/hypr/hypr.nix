@@ -40,7 +40,6 @@ in
         bemoji
       ];
 
-      # ".config/wallpapers".source = "${inputs.config-walls}";
       files =
         let
           path = ".config/hypr";

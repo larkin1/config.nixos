@@ -1,8 +1,5 @@
 { hostname, ... }:
 
-# let
-#   vm = config.server.vms.${hostname};
-# in
 {
   imports = [
     ../../lib/system/core/base.nix
