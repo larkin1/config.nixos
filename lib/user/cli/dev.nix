@@ -1,4 +1,4 @@
-_:
+{ pkgs, ... }:
 
 {
   imports = [
@@ -16,4 +16,11 @@ _:
     nix-index.enableZshIntegration = true;
     nix-index-database.comma.enable = true;
   };
+
+  documentation.dev.enable = true;
+
+  environment.systemPackages = with pkgs; [
+    man-pages-posix
+    man-pages
+  ];
 }
