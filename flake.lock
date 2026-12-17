@@ -113,10 +113,10 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796983410,
-        "narHash": "sha256-CD0mapqB8+KV09PjqG447+4SVVroYr42o04B1sIIm14=",
+        "lastModified": 1797484884,
+        "narHash": "sha256-VgDrPUfRdtx7UpoYXPK8xEobi+NBKMQFDYopXfyLO2Y=",
         "ref": "refs/heads/main",
-        "rev": "7f83f596613003e1ab4c2d5e9fda4dbf1de7ed2b",
+        "rev": "5a81ab60290a382abe2cd0d2c2e790facce02b99",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/schembriaiden/helium-browser-nix-flake"
@@ -421,10 +421,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797189117,
-        "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+        "lastModified": 1797333387,
+        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
         "ref": "nixos-unstable",
-        "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nixos/nixpkgs"
@@ -609,11 +609,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797311668,
-        "narHash": "sha256-5VxUVkD+sR5mxf4fQ/fVQwu+jBa3GysKmWsEqnO/8TM=",
+        "lastModified": 1797484933,
+        "narHash": "sha256-AWhQS6CIzYUcmM3k0E5J6SHWohHqnfT7f6jezfC5Au8=",
         "ref": "refs/heads/main",
-        "rev": "d1a57d8f0bbdd5b48dc0085914779d6e8f3dfa31",
-        "revCount": 38,
+        "rev": "30ecb2a76d12c64edabd99b5572232bfe86abe92",
+        "revCount": 40,
         "type": "git",
         "url": "ssh://git@github.com/larkin1/whatsai"
       },
