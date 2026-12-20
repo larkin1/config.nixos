@@ -42,7 +42,7 @@ in
     volumes = [
       {
         image = "/var/lib/microvms/${hostname}/whatsai.img";
-        size = 51200; # 50 GiB
+        size = 102400; # 100 GiB
         mountPoint = "/var/lib/whatsai";
         label = "whatsai";
       }
