@@ -29,7 +29,10 @@ in
   systemd.services.whatsai.serviceConfig = lanBlock;
   systemd.services.whatsai-aria2.serviceConfig = lanBlock;
 
+  boot.kernelModules = [ "overlay" ];
+
   services.whatsai = {
+    nixStore.enable = true;
     enable = true;
     environmentFile = config.sops.secrets.whatsai-env.path;
     environment = {
