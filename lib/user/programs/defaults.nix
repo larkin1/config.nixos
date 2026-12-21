@@ -11,6 +11,15 @@
     video/x-msvideo=mpv.desktop
     video/mpeg=mpv.desktop
     video/ogg=mpv.desktop
+    audio/ogg=mpv.desktop
+    audio/x-opus+ogg=mpv.desktop
+    audio/opus=mpv.desktop
+    audio/x-vorbis+ogg=mpv.desktop
+    audio/mpeg=mpv.desktop
+    audio/mp4=mpv.desktop
+    audio/aac=mpv.desktop
+    audio/x-wav=mpv.desktop
+    audio/flac=mpv.desktop
     text/html=helium.desktop
     application/pdf=helium.desktop
     x-scheme-handler/http=helium.desktop
