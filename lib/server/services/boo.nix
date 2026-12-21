@@ -10,5 +10,10 @@
     host = "0.0.0.0";
     port = 3017;
     environmentFile = config.sops.secrets.boo-env.path;
+    ssh = {
+      enable = true;
+      allowAnyKey = true;
+      openFirewall = true;
+    };
   };
 }
