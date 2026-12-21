@@ -20,6 +20,7 @@
     audio/aac=mpv.desktop
     audio/x-wav=mpv.desktop
     audio/flac=mpv.desktop
+    image/webp=mpv.desktop
     text/html=helium.desktop
     application/pdf=helium.desktop
     x-scheme-handler/http=helium.desktop
