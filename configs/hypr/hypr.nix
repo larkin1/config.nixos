@@ -28,7 +28,8 @@ in
         hypridle
         hyprpaper
         hyprcursor
-        rose-pine-hyprcursor
+        # rose-pine-hyprcursor
+        bibata-cursors
         slurp
         hyprscreenshot
         satty
@@ -108,7 +109,8 @@ in
     environment.sessionVariables = {
       ELECTRON_OZONE_PLATFORM_HINT = "wayland";
       GTK_USE_PORTAL = "1";
-      HYPRCURSOR_THEME = "rose-pine-hyprcursor";
+      XCURSOR_THEME = "Bibata-Modern-Ice";
+      XCURSOR_SIZE = "20";
     };
   };
 }
