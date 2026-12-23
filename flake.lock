@@ -37,11 +37,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797833391,
-        "narHash": "sha256-K02bge2NfXnWYshqBuA0m4m9236KGNwEoNTGr5yNGOE=",
+        "lastModified": 1798010748,
+        "narHash": "sha256-H/ASSQIk2BxCDIO8houXc9OYYzm6xm4S9ZLtLZ63pRA=",
         "ref": "refs/heads/main",
-        "rev": "0b224c53c09456e978ef3090ffd1bdf9d04a6d77",
-        "revCount": 7,
+        "rev": "ef65fb20794070ed490881828c1629f0883be849",
+        "revCount": 8,
         "type": "git",
         "url": "ssh://git@github.com/larkin1/boo"
       },
