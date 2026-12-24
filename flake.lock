@@ -609,11 +609,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798078038,
-        "narHash": "sha256-wvmNgXojcvP+uuEc+X6gH+HUo++eG7W4GlpiBj36Uk0=",
+        "lastModified": 1798083613,
+        "narHash": "sha256-A1+Nn2dAnWzjuf7dojk9SdMnLyJ/KJiFFiITvLsAYU0=",
         "ref": "refs/heads/main",
-        "rev": "6fe8d381dbb37c71839ea61d5562f41ccac4e12b",
-        "revCount": 48,
+        "rev": "7eac27f391548058c64712024a138d9d7116252f",
+        "revCount": 47,
         "type": "git",
         "url": "ssh://git@github.com/larkin1/whatsai"
       },
