@@ -43,15 +43,14 @@
           autoload -U compinit && compinit
 
           setopt HIST_FCNTL_LOCK
-          setopt HIST_IGNORE_DUPS
           setopt HIST_IGNORE_SPACE
+          setopt HIST_IGNORE_ALL_DUPS
+          setopt HIST_SAVE_NO_DUPS
           setopt SHARE_HISTORY
           setopt NO_APPEND_HISTORY
           setopt NO_EXTENDED_HISTORY
           setopt NO_HIST_EXPIRE_DUPS_FIRST
           setopt NO_HIST_FIND_NO_DUPS
-          setopt NO_HIST_IGNORE_ALL_DUPS
-          setopt NO_HIST_SAVE_NO_DUPS
 
           zstyle ':completion:*' menu select
           zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
