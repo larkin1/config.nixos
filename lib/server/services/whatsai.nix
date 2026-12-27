@@ -22,7 +22,10 @@ let
   };
 in
 {
-  imports = [ inputs.whatsai.nixosModules.default ];
+  imports = [
+    ../sites.nix
+    inputs.whatsai.nixosModules.default
+  ];
 
   sops.secrets.whatsai-env = { };
 
@@ -32,6 +35,7 @@ in
   boot.kernelModules = [ "overlay" ];
 
   services.whatsai = {
+    sandboxPorts = [ config.server.sites."boo.sprk.foo".port ];
     nixStore.enable = true;
     enable = true;
     environmentFile = config.sops.secrets.whatsai-env.path;
