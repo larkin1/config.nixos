@@ -1,7 +1,7 @@
 _:
 
 {
-  hardware.logitech.wireless.enable = true;
+  # hardware.logitech.wireless.enable = true;
 
   services.logiops = {
     enable = true;
