@@ -29,8 +29,11 @@ in
 
   sops.secrets.whatsai-env = { };
 
-  systemd.services.whatsai.serviceConfig = lanBlock;
-  systemd.services.whatsai-aria2.serviceConfig = lanBlock;
+  systemd.services = {
+    whatsai.serviceConfig = lanBlock;
+    whatsai-aria2.serviceConfig = lanBlock;
+    whatsai-pot.serviceConfig = lanBlock;
+  };
 
   boot.kernelModules = [ "overlay" ];
 
